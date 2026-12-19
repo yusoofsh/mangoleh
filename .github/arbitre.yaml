@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jdx/arbitre/main/schema/arbitre-config.json
+#
+# arbitre checks the GitHub Actions workflows, composite actions and Dependabot
+# configuration of this repository. The findings that were present when this
+# file was written are recorded in .github/arbitre-baseline.json, so the build
+# fails only on a new finding.
+profile: default
+baseline: auto
+
+rules:
+  # shellcheck and pyflakes come from the runner image and their version is not
+  # pinned, so a runner upgrade would otherwise turn an unchanged repository red
+  # on a false positive. Their findings stay visible as warnings.
+  shellcheck: warn
+  pyflakes: warn
+  # The shared reusable workflows of dsgid/actions-workflows are called by the
+  # moving "v1" tag on purpose: the Release Tag workflow moves it on every push
+  # to main, so a caller picks up each fix without a bump.
+  unpinned-uses:
+    policies:
+      dsgid/*: ref-pin
+
+# The labels of the runners that the workflows of this repository use.
+self-hosted-runner:
+  labels:
+    - self-hosted
+    - Linux
+    - X64
+    - ARM64
+    - dsg-owned
+    - dsg-orchid
+    - dsg-fringe
+    - petfirst-owned
+    - ubuntu-slim
