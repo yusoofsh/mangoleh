@@ -693,18 +693,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/helpers@npm:^7.17.8":
-  version: 7.17.8
-  resolution: "@babel/helpers@npm:7.17.8"
-  dependencies:
-    "@babel/template": "npm:^7.16.7"
-    "@babel/traverse": "npm:^7.17.3"
-    "@babel/types": "npm:^7.17.0"
-  checksum: 10c0/517db0745e9a1f11165f05d78707388fc23e131d52a719c9afa01af86938e7377598f1f88f275e495cc983857284c120980e70c5c52955e1120ddde9f79e4323
-  languageName: node
-  linkType: hard
-
-"@babel/helpers@npm:^7.29.20":
+"@babel/helpers@npm:^7.17.8, @babel/helpers@npm:^7.29.20":
   version: 7.29.20
   resolution: "@babel/helpers@npm:7.29.20"
   dependencies:
