@@ -16,62 +16,6 @@
       "context": "94f6b798c1d7dbca",
       "occurrence": 0,
       "message": "\"timeout-minutes\" is not set at this job. Set it to avoid wasting runner minutes when the job hangs. Set \"default-minutes\" in the \"missing-timeout\" rule options of the configuration to turn on the --fix fix"
-    },
-    {
-      "file": ".github/workflows/codeql-analysis.yml",
-      "rule": "unpinned-uses",
-      "fingerprint": "6101cd2d61a4a15e",
-      "context": "58d683c91202e9f9",
-      "occurrence": 0,
-      "message": "action \"actions/checkout@v7\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
-    },
-    {
-      "file": ".github/workflows/codeql-analysis.yml",
-      "rule": "unpinned-uses",
-      "fingerprint": "84e3c87460c9b2f6",
-      "context": "3e5b201b02236e45",
-      "occurrence": 0,
-      "message": "action \"github/codeql-action/init@v2\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
-    },
-    {
-      "file": ".github/workflows/codeql-analysis.yml",
-      "rule": "outdated-action-runner",
-      "fingerprint": "9490d0f01465ae48",
-      "context": "de25bf0d5866cb2d",
-      "occurrence": 0,
-      "message": "the runner of \"github/codeql-action/init@v2\" action is too old to run on GitHub Actions. update the action's version to fix this issue"
-    },
-    {
-      "file": ".github/workflows/codeql-analysis.yml",
-      "rule": "unpinned-uses",
-      "fingerprint": "3453768a5b807aef",
-      "context": "1d1d2f295b702883",
-      "occurrence": 0,
-      "message": "action \"github/codeql-action/autobuild@v2\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
-    },
-    {
-      "file": ".github/workflows/codeql-analysis.yml",
-      "rule": "outdated-action-runner",
-      "fingerprint": "725d72100395e444",
-      "context": "bd2645782803fe01",
-      "occurrence": 0,
-      "message": "the runner of \"github/codeql-action/autobuild@v2\" action is too old to run on GitHub Actions. update the action's version to fix this issue"
-    },
-    {
-      "file": ".github/workflows/codeql-analysis.yml",
-      "rule": "unpinned-uses",
-      "fingerprint": "d039b38d1211462a",
-      "context": "780fb7715c11490b",
-      "occurrence": 0,
-      "message": "action \"github/codeql-action/analyze@v2\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
-    },
-    {
-      "file": ".github/workflows/codeql-analysis.yml",
-      "rule": "outdated-action-runner",
-      "fingerprint": "69c46f8ff0f26731",
-      "context": "4bd31f53f81e89f5",
-      "occurrence": 0,
-      "message": "the runner of \"github/codeql-action/analyze@v2\" action is too old to run on GitHub Actions. update the action's version to fix this issue"
     }
   ]
 }
