@@ -2086,6 +2086,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/runtime@npm:^7.20.13":
+  version: 7.29.20
+  resolution: "@babel/runtime@npm:7.29.20"
+  checksum: 10c0/33ee4d1d255812ee17f6d8db14a0bcef7a123bb6b28efb239f01b39f6bc2ec5bfc92050b5763e22ab7b46a4a5e4d7143b472f8008c5d558816c268b9ae770cc7
+  languageName: node
+  linkType: hard
+
 "@babel/template@npm:^7.16.7":
   version: 7.16.7
   resolution: "@babel/template@npm:7.16.7"
@@ -9875,17 +9882,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"gatsby-remark-prismjs@npm:^5.11.0":
-  version: 5.11.0
-  resolution: "gatsby-remark-prismjs@npm:5.11.0"
+"gatsby-remark-prismjs@npm:^7.16.0":
+  version: 7.16.0
+  resolution: "gatsby-remark-prismjs@npm:7.16.0"
   dependencies:
-    "@babel/runtime": "npm:^7.15.4"
-    parse-numeric-range: "npm:^1.2.0"
+    "@babel/runtime": "npm:^7.20.13"
+    parse-numeric-range: "npm:^1.3.0"
     unist-util-visit: "npm:^2.0.3"
   peerDependencies:
-    gatsby: ^3.0.0-next.0
+    gatsby: ^5.0.0-next
     prismjs: ^1.15.0
-  checksum: 10c0/3459155a0e6a284895718f29b8d8965e2b59f703e031712fb59d74c23c42aa507a6e681f623867ac5cb8d88d4579a4650d58249d49c0f1b7d47e67ff1be0a1b1
+  checksum: 10c0/428eddcf68ba25151316fccb73669d28ac10e68adbba687a8dfcadbf900557cc688dbd7f7480228be7ac0c32d5239488ef526e0962e8455aed7d0f0700499622
   languageName: node
   linkType: hard
 
@@ -13180,7 +13187,7 @@ __metadata:
     gatsby-remark-code-titles: "npm:^1.1.0"
     gatsby-remark-external-links: "npm:0.0.4"
     gatsby-remark-images: "npm:^5.11.0"
-    gatsby-remark-prismjs: "npm:^5.11.0"
+    gatsby-remark-prismjs: "npm:^7.16.0"
     gatsby-source-filesystem: "npm:^3.14.0"
     gatsby-transformer-remark: "npm:^5.25.1"
     gatsby-transformer-sharp: "npm:^3.14.0"
@@ -14893,7 +14900,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"parse-numeric-range@npm:^1.2.0":
+"parse-numeric-range@npm:^1.3.0":
   version: 1.3.0
   resolution: "parse-numeric-range@npm:1.3.0"
   checksum: 10c0/53465afaa92111e86697281b684aa4574427360889cc23a1c215488c06b72441febdbf09f47ab0bef9a0c701e059629f3eebd2fe6fb241a254ad7a7a642aebe8
